@@ -1,0 +1,17 @@
+=== INFORME DE TEMPERATURAS HELIOS FACTORY ===
+
+Top 5 maquinas por temperatura mas alta:
+
+1. Temp: 8761
+2. Temp: 5244
+3. Temp: 5130
+4. Temp: 5022
+5. Temp: 4961
+
+Top 5 maquinas por temperatura mas baja:
+
+1. Temp: 1123
+2. Temp: 3311
+3. Temp: 3822
+4. Temp: 3955
+5. Temp: 4088
