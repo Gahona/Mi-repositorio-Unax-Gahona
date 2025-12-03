@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>examen</title>
+</head>
+<body>
+    <form action="">
+        <h1>Reserva de Coche de alquiler</h1>
+            <label for="text">Nombre Completo *</label>
+            <input type="text" id="nombre" placeholder="Tu nombre"><br><br>
+            <label for="text">Correo electronico *</label>
+            <input type="email" id="email" placeholder="Correo@ejemplo.com"><br><br>
+            <label for="text">Fecha de recogida *</label>
+            <input type="date" id="fecha"><br><br>
+            <label for="text">Tipo de coche *</label>
+            <select id="selecionar" placeholder="Seleccione una Opcion">
+                <option value="selecionar"  disabled>Seleccionar una opcion</option>
+                <option value="luxury">luxury</option>
+                <option value="mini">Mini</option>
+                <option value="sport">Sport</option>
+            </select><br><br>
+            <input type="button" id="boton" value="Enviar Reserva" onclick="validarNombre()"><br><br>
+    </form>
+    <script>
+        function validarNombre() {
+            const nombre = document.getElementById("nombre").value;
+
+            if (nombre.length > 5) {
+                alert("nombre correcto ");
+                return true;
+
+            } else {
+                alert("Nombre incorrecto");
+                return false;
+            }
+        }
+    </script>
+</body>
+</html>
